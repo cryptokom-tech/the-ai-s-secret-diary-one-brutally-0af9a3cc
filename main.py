@@ -10,6 +10,9 @@ def valid(text):
         and text.strip() != ""
         and "\n" not in text
         and "\r" not in text
+        # One single sentence: exactly one full stop, the line's own end.
+        and text.count(".") == 1
+        and text.endswith(".")
     )
 
 
